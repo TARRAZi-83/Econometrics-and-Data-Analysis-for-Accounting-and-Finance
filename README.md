@@ -1,0 +1,2 @@
+# Econometrics-and-Data-Analysis-for-Accounting-and-Finance
+Econometrics Project | MSc Finance @ University of Bath  Predictive regression analysis on the US Equity Risk Premium:  Analysis: Testing climate vulnerability (ND-GAIN) vs. traditional predictors (Dividend Yield, Term Spread). +1  Methodology: OLS &amp; HAC robust regressions , Jarque-Bera normality tests , and Chow tests for structural breaks
